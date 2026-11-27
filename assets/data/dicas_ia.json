@@ -1,0 +1,66 @@
+{
+ "A": {
+  "acerto": [
+   "Parabéns, excelente execução! Mantenha o polegar totalmente esticado ao lado do dedo indicador, sem dobrá-lo, para garantir que o sinal fique bem definido.",
+   "Parabéns, excelente execução! Mantenha o polegar totalmente esticado e encostado na lateral do punho fechado para garantir que o sinal fique bem definido.",
+   "Parabéns, excelente execução! Mantenha o polegar esticado e colado na lateral do punho, evitando que ele fique dobrado ou afastado da mão."
+  ],
+  "erro:C": [
+   "Feche todos os dedos da mão em um punho cerrado, mantendo o polegar esticado e encostado na lateral do dedo indicador. Diferente da letra 'C', o polegar não deve ficar curvado, mas sim totalmente reto e alinhado ao lado do dedo."
+  ],
+  "erro": [
+   "Feche todos os dedos da mão em direção à palma, mantendo o polegar esticado e encostado na lateral do dedo indicador. O polegar deve ficar reto e não dobrado sobre os outros dedos.",
+   "Feche todos os dedos da mão em direção à palma, mantendo o polegar esticado ao lado do dedo indicador. O polegar deve ficar totalmente reto e encostado na lateral do indicador, sem dobrar."
+  ],
+  "erro:B": [
+   "Feche todos os dedos da mão em um punho cerrado, mantendo apenas o polegar esticado lateralmente, encostado na lateral do dedo indicador. Certifique-se de não deixar o polegar dobrado ou para fora, pois isso diferencia o 'A' de outras letras.",
+   "Feche os dedos da mão em formato de punho, mantendo o polegar esticado lateralmente, encostado na lateral do dedo indicador. Certifique-se de que o polegar não esteja dobrado ou escondido, pois essa é a marca que diferencia o 'A' do 'B'."
+  ],
+  "erro:D": [
+   "Feche todos os dedos da mão em punho, mantendo o polegar esticado ao lado do dedo indicador. Diferente da letra 'D', o polegar não deve ficar levantado para cima, mas sim encostado lateralmente na mão.",
+   "Feche todos os dedos da mão em formato de punho, mantendo o polegar esticado e posicionado lateralmente, encostado na lateral do dedo indicador. Diferente do 'D', o polegar não deve ficar levantado para cima, mas sim totalmente colado à lateral da mão."
+  ]
+ },
+ "B": {
+  "acerto": [
+   "Parabéns, excelente execução! Mantenha os dedos bem unidos e esticados, evitando curvar a ponta dos dedos para que o sinal fique bem nítido.",
+   "Parabéns, você fez o sinal corretamente! Para aperfeiçoar, mantenha o polegar bem flexionado e encostado na palma da mão, garantindo que os outros quatro dedos fiquem bem esticados e unidos."
+  ]
+ },
+ "C": {
+  "acerto": [
+   "Parabéns, excelente execução! Tente manter os dedos levemente curvados e unidos, sem tensionar a mão, para que o formato da letra \"C\" fique bem definido."
+  ]
+ },
+ "E": {
+  "acerto": [
+   "Parabéns, você acertou! Para aperfeiçoar, mantenha os dedos bem curvados e encostados na palma da mão, garantindo que o polegar fique posicionado exatamente abaixo dos outros dedos."
+  ],
+  "erro:B": [
+   "Dobre todos os dedos da mão em direção à palma, mantendo as pontas dos dedos encostadas na base da palma para formar uma garra. Diferente do 'B', o polegar deve ficar dobrado junto aos outros dedos, sem esticá-lo sobre a palma."
+  ]
+ },
+ "F": {
+  "erro:B": [
+   "No sinal de 'F', encoste a ponta do dedo indicador na ponta do polegar, mantendo os outros três dedos esticados para cima. Diferente do 'B', onde todos os dedos ficam esticados e juntos, o 'F' forma um círculo entre o indicador e o polegar."
+  ]
+ },
+ "K": {
+  "acerto": [
+   "Parabéns, você acertou! Para aperfeiçoar, mantenha o dedo médio e o anelar levemente dobrados, enquanto o polegar pressiona a lateral do dedo médio para garantir a firmeza do movimento.",
+   "Parabéns, você acertou! Para aperfeiçoar, mantenha o dedo médio e o anelar levemente dobrados e encoste o polegar na lateral do dedo médio, fazendo um movimento suave de leve oscilação para cima.",
+   "Parabéns, você acertou! Para aperfeiçoar, faça o movimento de leve oscilação do pulso para cima e para baixo, mantendo o dedo médio e o indicador bem firmes."
+  ]
+ },
+ "J": {
+  "acerto": [
+   "Parabéns, excelente execução! Para aperfeiçoar, faça o movimento do dedo mindinho desenhando o formato da letra \"J\" de forma fluida e precisa no ar.",
+   "Parabéns, você acertou! Ao desenhar o \"J\" no ar, certifique-se de que o movimento de curva no final seja bem fluido e preciso para não confundir com outras letras.",
+   "Parabéns, excelente execução! Para aperfeiçoar, certifique-se de que o movimento do seu dedo mindinho desenhe a curva da letra \"J\" de forma fluida e precisa no ar."
+  ],
+  "erro": [
+   "Feche a mão mantendo apenas o dedo mínimo estendido e faça um movimento curvo no ar desenhando a letra \"J\". A palma da mão deve estar voltada para frente durante a execução do traçado.",
+   "Feche a mão mantendo apenas o dedo mínimo estendido e, em seguida, faça o desenho da letra 'J' no ar com a ponta desse dedo. O movimento deve ser contínuo, descendo e curvando levemente para a esquerda."
+  ]
+ }
+}

@@ -1,0 +1,103 @@
+{
+  "classes": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "J",
+    "K",
+    "NENHUM"
+  ],
+  "fps_alvo": 15,
+  "janela": 24,
+  "n_features": 65,
+  "features": "63 da pose (pontos - pulso, x e z vezes aspecto, dividido pelo tamanho da mão) + dx, dy do pulso em tamanhos de mão",
+  "sinais_dinamicos": [
+    "H",
+    "J",
+    "K",
+    "X",
+    "Z"
+  ],
+  "modelo_do_jogo": "lstm",
+  "melhor_na_validacao": "lstm",
+  "arquivo_pesos": "libras_lstm_pesos.npz",
+  "movimento_min": 0.6,
+  "arquivo_formas": "libras_lstm_formas.npz",
+  "limite_forma": {
+    "J": 0.4401,
+    "K": 0.2903
+  },
+  "pares_forma": [
+    [
+      0,
+      4
+    ],
+    [
+      0,
+      8
+    ],
+    [
+      0,
+      12
+    ],
+    [
+      0,
+      16
+    ],
+    [
+      0,
+      20
+    ],
+    [
+      4,
+      8
+    ],
+    [
+      8,
+      12
+    ],
+    [
+      12,
+      16
+    ],
+    [
+      16,
+      20
+    ],
+    [
+      4,
+      12
+    ],
+    [
+      4,
+      16
+    ],
+    [
+      4,
+      20
+    ],
+    [
+      5,
+      8
+    ],
+    [
+      9,
+      12
+    ],
+    [
+      13,
+      16
+    ],
+    [
+      17,
+      20
+    ],
+    [
+      2,
+      4
+    ]
+  ],
+  "pares_confundidos": []
+}

@@ -6,15 +6,13 @@ opencv-python>=4.8.0
 mediapipe>=0.10.0
 numpy>=1.24.0
 
-# Machine Learning (classificador de gestos)
-scikit-learn>=1.3.0
-joblib>=1.3.0
+# Reconhecimento: a LSTM roda com NumPy (pesos exportados pelo notebook 1).
 
 # Interface gráfica
 pygame-ce>=2.5.0
 
-# Texto para voz
-pyttsx3>=2.90
+# Coach IA (opcional: sem isso o jogo usa as dicas fixas)
+google-generativeai>=0.8.0
 
 # Utilitários
 python-dotenv>=1.0.0
